@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Портфолио — Никита Подунов</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="desktop">
+      <header class="menu-bar">
+        <div class="menu-left">
+          <span class="apple"></span>
+          <span>Finder</span>
+          <span>Файл</span>
+          <span>Правка</span>
+          <span>Вид</span>
+          <span>Окно</span>
+          <span>Справка</span>
+        </div>
+        <div class="menu-right">
+          <span>Портфолио Никиты Подунова</span>
+        </div>
+      </header>
+
+      <main class="desktop-area">
+        <section class="icon-grid">
+          <button class="desktop-icon" data-window="experience">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="img">
+                <defs>
+                  <linearGradient id="folder" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#e9f0ff" />
+                    <stop offset="1" stop-color="#a7bce8" />
+                  </linearGradient>
+                </defs>
+                <rect x="6" y="18" width="52" height="34" rx="4" fill="url(#folder)" stroke="#5d6c93" stroke-width="2" />
+                <path d="M8 18h22l4-6h22" fill="#c4d5ff" stroke="#5d6c93" stroke-width="2" />
+              </svg>
+            </span>
+            <span class="label">Опыт</span>
+          </button>
+          <button class="desktop-icon" data-window="projects">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="img">
+                <defs>
+                  <linearGradient id="doc" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#ffffff" />
+                    <stop offset="1" stop-color="#d7d7d7" />
+                  </linearGradient>
+                </defs>
+                <rect x="14" y="10" width="36" height="46" rx="3" fill="url(#doc)" stroke="#707070" stroke-width="2" />
+                <path d="M20 22h24M20 30h24M20 38h18" stroke="#7b7b7b" stroke-width="2" />
+                <circle cx="46" cy="44" r="8" fill="#7aa7ff" stroke="#3f5fa0" stroke-width="2" />
+                <path d="M46 39v10M41 44h10" stroke="#1f2f55" stroke-width="2" />
+              </svg>
+            </span>
+            <span class="label">Проекты</span>
+          </button>
+          <button class="desktop-icon" data-window="contacts">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="img">
+                <defs>
+                  <linearGradient id="phone" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#c2f1ff" />
+                    <stop offset="1" stop-color="#6ba8d6" />
+                  </linearGradient>
+                </defs>
+                <rect x="18" y="6" width="28" height="52" rx="6" fill="url(#phone)" stroke="#46617a" stroke-width="2" />
+                <circle cx="32" cy="48" r="4" fill="#305273" />
+                <rect x="22" y="12" width="20" height="30" rx="3" fill="#ffffff" stroke="#7da0bf" stroke-width="2" />
+              </svg>
+            </span>
+            <span class="label">Контакты</span>
+          </button>
+          <button class="desktop-icon" data-window="gallery">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="img">
+                <defs>
+                  <linearGradient id="photo" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#ffeab5" />
+                    <stop offset="1" stop-color="#c98d5c" />
+                  </linearGradient>
+                </defs>
+                <rect x="10" y="12" width="44" height="40" rx="4" fill="url(#photo)" stroke="#7b5a3a" stroke-width="2" />
+                <path d="M14 44l12-14 10 12 8-10 8 12" fill="#5f8ed6" />
+                <circle cx="24" cy="24" r="4" fill="#fff2d7" />
+              </svg>
+            </span>
+            <span class="label">Галерея</span>
+          </button>
+          <button class="desktop-icon" data-window="trash">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="img">
+                <defs>
+                  <linearGradient id="bin" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#ffffff" />
+                    <stop offset="1" stop-color="#cfd4d8" />
+                  </linearGradient>
+                </defs>
+                <rect x="18" y="18" width="28" height="36" rx="4" fill="url(#bin)" stroke="#6f7b82" stroke-width="2" />
+                <rect x="14" y="14" width="36" height="6" rx="2" fill="#e4e7ea" stroke="#6f7b82" stroke-width="2" />
+                <path d="M26 24v22M32 24v22M38 24v22" stroke="#8a959c" stroke-width="2" />
+              </svg>
+            </span>
+            <span class="label">Корзина</span>
+          </button>
+        </section>
+
+        <section class="window" id="experience" aria-hidden="true">
+          <div class="title-bar">
+            <div class="window-controls">
+              <button class="close" data-close>×</button>
+              <span class="title">Опыт</span>
+            </div>
+          </div>
+          <div class="window-content">
+            <h1>Подунов Никита Антонович</h1>
+            <p class="subtitle">Продуктовый маркетолог · 4+ года опыта</p>
+
+            <div class="card">
+              <h2>Нетология</h2>
+              <p class="meta">Март 2025 — настоящее время · Продуктовый маркетолог</p>
+              <ul>
+                <li>Перезапустил воронку бесплатных образовательных продуктов — рост конверсии в покупку на 40%.</li>
+                <li>Лидировал продвижение программ высшего образования и совместных бакалавриатов/магистратур/ДПО с вузами.</li>
+                <li>Самостоятельно разработал и внедрил воронку продаж TG мини-апп.</li>
+                <li>Вывел несколько продуктов на рынок: от УТП и CJM до всей маркетинговой воронки.</li>
+                <li>Вёл проекты: контроль задач команд, постановка ТЗ.</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h2>Яндекс Лавка</h2>
+              <p class="meta">Август 2024 — февраль 2025 · Менеджер по CRM-коммуникациям</p>
+              <ul>
+                <li>Продвигал сервис в экосистеме YandexGo в России и СНГ через in-app форматы.</li>
+                <li>Анализировал эффективность CRM-кампаний и сегментацию.</li>
+                <li>Запускал персонализированные push-уведомления.</li>
+                <li>Кросс-взаимодействовал с продуктовой командой, аналитиками, дизайнерами, маркетологами.</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h2>СПбГУ, ВШМ — GSOM SPbU Case Club</h2>
+              <p class="meta">Август 2022 — апрель 2024 · Marketing lead проекта</p>
+              <ul>
+                <li>Руководил командой из 6 человек, формировал контент-план и работал на мероприятиях кейс-клуба.</li>
+                <li>Запустил концепцию продвижения кейс-клуба среди студентов ВШМ СПбГУ и других вузов.</li>
+                <li>Привлёк 1500+ подписчиков во ВКонтакте без платной рекламы.</li>
+                <li>Провёл редизайн бренда GSOM SPbU Case Club и выпуск первого кейс-бука.</li>
+                <li>Создал программу лояльности с Apple Wallet и Google Pay, увеличив посещаемость до 250%.</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h2>СПбГУ, ВШМ — «Олимпиада для первых»</h2>
+              <p class="meta">Январь 2024 — март 2024 · Продуктовый маркетолог</p>
+              <ul>
+                <li>Разработал и внедрил маркетинговую стратегию, увеличив заявки на 60% при снижении бюджета на 75%.</li>
+                <li>Распределил задачи между командами, обеспечив синхронизацию проекта.</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h2>Конференция «Менеджмент Будущего»</h2>
+              <p class="meta">Март 2023 — октябрь 2023 · Marketing lead</p>
+              <ul>
+                <li>Провёл редизайн бренда и реализовал стратегию, увеличив заявки на 200%.</li>
+                <li>Выстроил партнёрства с 15+ крупными компаниями.</li>
+                <li>Анализировал результаты кампаний, работал с документацией, статистикой и VK ORD.</li>
+                <li>Управлял командой из 4 человек.</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h2>СПбГУ, ВШМ — ESG lab</h2>
+              <p class="meta">Февраль 2023 — июнь 2023 · Продуктовый маркетолог</p>
+              <ul>
+                <li>Привлёк 140+ студентов ВШМ СПбГУ в кейс-чемпионат через маркетинговые инструменты.</li>
+                <li>Разработал фирменный стиль и поддерживал сайт проекта на ReadyMag.</li>
+                <li>Собрал «пакеты победителей» и выстроил коммуникации со стейкхолдерами.</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h2>СПбГУ, ВШМ — Центр предпринимательства</h2>
+              <p class="meta">Октябрь 2021 — декабрь 2022 · Начинающий исследователь</p>
+              <ul>
+                <li>Соавтор научной статьи с топ-менеджером «Северсталь».</li>
+                <li>Провёл библиометрический анализ (поиск и анализ литературы).</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h2>Конференция «Менеджмент Будущего»</h2>
+              <p class="meta">Ноябрь 2021 — ноябрь 2022 · Менеджер отдела маркетинга</p>
+              <ul>
+                <li>Создавал посты и тексты, работал с анимированными рекламными материалами.</li>
+                <li>Разрабатывал дизайн мерча и презентации для кейсов партнёров (ВТБ, BIOKAD).</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="window" id="projects" aria-hidden="true">
+          <div class="title-bar">
+            <div class="window-controls">
+              <button class="close" data-close>×</button>
+              <span class="title">Проекты</span>
+            </div>
+          </div>
+          <div class="window-content">
+            <h2>Ключевые проекты</h2>
+            <div class="card">
+              <h3>TG мини-апп для продаж образовательных продуктов</h3>
+              <p>Спроектировал и внедрил воронку продаж для TG мини-апп, выстроил цепочку касаний и метрик.</p>
+            </div>
+            <div class="card">
+              <h3>GSOM SPbU Case Club</h3>
+              <p>Редизайн бренда, запуск кейс-бука и программа лояльности с Apple Wallet/Google Pay, рост аудитории и посещаемости мероприятий.</p>
+            </div>
+            <div class="card">
+              <h3>«Олимпиада для первых»</h3>
+              <p>Маркетинговая стратегия с ростом заявок на 60% при снижении рекламного бюджета на 75%.</p>
+            </div>
+            <div class="card">
+              <h3>Конференция «Менеджмент Будущего»</h3>
+              <p>Комплексное продвижение конференции: стратегия, партнёрства и рост заявок на 200%.</p>
+            </div>
+            <div class="card">
+              <h3>ESG lab</h3>
+              <p>Фирменный стиль, сайт на ReadyMag и коммуникации со стейкхолдерами проекта.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="window" id="contacts" aria-hidden="true">
+          <div class="title-bar">
+            <div class="window-controls">
+              <button class="close" data-close>×</button>
+              <span class="title">Контакты</span>
+            </div>
+          </div>
+          <div class="window-content">
+            <h2>Связаться со мной</h2>
+            <ul class="contacts">
+              <li><strong>Телефон:</strong> <a href="tel:+79997927509">+7 (999) 792-75-09</a></li>
+              <li><strong>Email:</strong> <a href="mailto:podunovnikita@gmail.com">podunovnikita@gmail.com</a></li>
+              <li><strong>Город:</strong> Санкт-Петербург (готов к переезду и командировкам)</li>
+              <li><strong>Гражданство:</strong> Россия · есть разрешение на работу</li>
+              <li><strong>Тип занятости:</strong> Полная · офис/удалённо/гибрид</li>
+            </ul>
+
+            <div class="card">
+              <h3>Навыки</h3>
+              <p>
+                CRM-маркетинг, маркетинговая стратегия, email-маркетинг, Customer Journey Mapping, аналитика кампаний,
+                таргетированная реклама, контент-планирование, A/B тесты, Figma, MS Excel, Atlassian Jira,
+                Яндекс.Метрика, Яндекс.Директ, работа в команде.
+              </p>
+            </div>
+
+            <div class="card">
+              <h3>Языки</h3>
+              <p>Русский — родной · Английский — B2 (средне-продвинутый)</p>
+            </div>
+
+            <div class="card">
+              <h3>Образование</h3>
+              <ul>
+                <li>СПбГУ, Высшая школа менеджмента — Бакалавр, менеджмент (2025)</li>
+                <li>НИУ ВШЭ — Магистр (2027)</li>
+                <li>Школа дизайна: «Дизайн и продвижение цифрового продукта»</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3>Права</h3>
+              <p>Категория B</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="window" id="gallery" aria-hidden="true">
+          <div class="title-bar">
+            <div class="window-controls">
+              <button class="close" data-close>×</button>
+              <span class="title">Галерея</span>
+            </div>
+          </div>
+          <div class="window-content">
+            <h2>Визуальные заметки</h2>
+            <div class="gallery-grid">
+              <figure class="gallery-item">
+                <div class="retro-frame"></div>
+                <figcaption>Воронка продаж: TG мини-апп</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <div class="retro-frame alt"></div>
+                <figcaption>Редизайн бренда GSOM Case Club</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <div class="retro-frame sun"></div>
+                <figcaption>Конференция «Менеджмент Будущего»</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <div class="retro-frame night"></div>
+                <figcaption>ESG lab — фирменный стиль</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="window" id="trash" aria-hidden="true">
+          <div class="title-bar">
+            <div class="window-controls">
+              <button class="close" data-close>×</button>
+              <span class="title">Корзина</span>
+            </div>
+          </div>
+          <div class="window-content">
+            <h2>Корзина пуста</h2>
+            <p>Здесь будут храниться удалённые файлы. Пока всё аккуратно разложено по папкам.</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
