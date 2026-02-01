@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>История Переяславки в названиях улиц</title>
+  <style>
+    :root{
+      --bg: #f3f5f7;          /* светло-серый фон */
+      --card: #ffffff;        /* белые карточки */
+      --text: #132235;        /* темно-синий текст */
+      --muted: #5a6b7c;       /* вторичный текст */
+      --accent: #1f6f5b;      /* зеленый акцент */
+      --border: #dbe3ea;      /* границы */
+      --shadow: 0 10px 30px rgba(19,34,53,0.08);
+      --radius: 16px;
+      --maxw: 980px;
+    }
+
+    * { box-sizing: border-box; }
+    body{
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .container{
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 28px 16px 40px;
+    }
+
+    header{
+      margin-bottom: 18px;
+    }
+
+    .hero{
+      background: linear-gradient(180deg, rgba(31,111,91,0.10), rgba(255,255,255,0.0));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    h1{
+      margin: 0 0 8px 0;
+      font-size: clamp(24px, 3vw, 34px);
+      letter-spacing: -0.2px;
+    }
+
+    .subtitle{
+      margin: 0 0 12px 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .badge{
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(31,111,91,0.30);
+      color: var(--accent);
+      background: rgba(31,111,91,0.06);
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .grid{
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 900px){
+      .grid{
+        grid-template-columns: 1fr 1fr;
+      }
+      .span-2{ grid-column: 1 / -1; }
+    }
+
+    .card{
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h2{
+      margin: 0 0 10px 0;
+      font-size: 18px;
+    }
+
+    .card p{
+      margin: 0 0 10px 0;
+      color: var(--text);
+    }
+
+    .muted{
+      color: var(--muted);
+    }
+
+    ul{
+      margin: 10px 0 0 18px;
+      padding: 0;
+    }
+
+    li{
+      margin: 6px 0;
+    }
+
+    .steps{
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .steps li strong{
+      color: var(--accent);
+    }
+
+    .map-wrap{
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden; /* чтобы карта тоже была со скруглением */
+      box-shadow: var(--shadow);
+      background: #fff;
+    }
+
+    .map-caption{
+      padding: 10px 14px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+      background: rgba(243,245,247,0.6);
+    }
+
+    /* Чтобы встроенная Яндекс-карта занимала всю ширину контейнера */
+    .map-inner{
+      width: 100%;
+      min-height: 520px;
+    }
+
+    /* Лёгкая “кнопка-линк” для контакта (если захочешь добавить email/телефон) */
+    .contact-pill{
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(19,34,53,0.18);
+      color: var(--text);
+      text-decoration: none;
+      background: rgba(19,34,53,0.03);
+    }
+    .contact-pill:hover{
+      border-color: rgba(31,111,91,0.5);
+      background: rgba(31,111,91,0.06);
+    }
+
+    footer{
+      margin-top: 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 10px 0 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <span class="badge">Итоговый проект по истории</span>
+      <h1>История Переяславки в названиях улиц</h1>
+      <p class="subtitle">Интерактивная карта, на которой каждая улица рассказывает свою историю.</p>
+      <p class="muted" style="margin:0;">
+        Этот сайт создан, чтобы показать, как история посёлка Переяславка отражается в названиях его улиц — через события, людей и этапы развития.
+      </p>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <h2>О проекте</h2>
+        <p>
+          Проект посвящён изучению истории посёлка Переяславка через названия его улиц.
+          Многие улицы получили свои названия в разные исторические периоды и отражают важные события,
+          известных людей, особенности местности и развитие посёлка.
+        </p>
+        <p class="muted" style="margin:0;">
+          Цель проекта — показать, что названия улиц являются частью истории и помогают лучше понять прошлое родного края.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Как пользоваться картой</h2>
+        <ul class="steps">
+          <li><strong>1.</strong> Нажмите на улицу или метку на карте.</li>
+          <li><strong>2.</strong> Прочитайте краткую историю и происхождение названия.</li>
+          <li><strong>3.</strong> Узнайте, с каким историческим периодом она связана.</li>
+        </ul>
+      </section>
+
+      <section class="card span-2">
+        <h2>Интерактивная карта улиц Переяславки</h2>
+
+        <div class="map-wrap">
+          <div class="map-inner">
+            <!-- Встроенная Яндекс.Карта (твой код) -->
+            <script type="text/javascript" charset="utf-8" async
+              src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Ae28cca2b6cfc9496cd67aa415d1d513f6d28587f7e837c978a4d8fe6598edf3c&amp;width=100%25&amp;height=520&amp;lang=ru_RU&amp;scroll=true">
+            </script>
+          </div>
+          <div class="map-caption">Выберите улицу на карте, чтобы узнать её историю.</div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Улицы, представленные в проекте</h2>
+        <ul>
+          <li>улица Ленина</li>
+          <li>улица Октябрьская</li>
+          <li>улица Индустриальная</li>
+          <li>улица Чапаева</li>
+          <li>улица Вокзальная</li>
+          <li>улица Крылова</li>
+          <li>улица Набережная</li>
+          <li>улица Центральная</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Об авторе проекта</h2>
+        <p style="margin:0 0 8px 0;">
+          Проект выполнил:<br>
+          <strong>Подунов Денис Антонович</strong>, обучающийся 8 «В» класса МБОУ СОШ №1
+        </p>
+        <p class="muted" style="margin:0;">
+          Руководитель проекта: Федосова Оксана Павловна, учитель истории и обществознания
+        </p>
+
+        <!-- Если захочешь добавить контакт (email/телефон/ссылка) — просто замени # -->
+        <!-- <a class="contact-pill" href="#">Контакт автора</a> -->
+      </section>
+    </main>
+
+    <footer>
+      Итоговый индивидуальный проект по истории · 2025–2026 учебный год
+    </footer>
+  </div>
+</body>
+</html>
